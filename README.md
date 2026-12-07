@@ -1,6 +1,6 @@
 # HustleHub+: Secure Freelance Marketplace
 
-[![CI/CD Pipeline](https://github.com/LEA-GO/hustlehub-freelance-marketplace/actions/workflows/ci.yml/badge.svg)](https://github.com/LEA-GO/hustlehub-freelance-marketplace/actions/workflows/ci.yml)
+[![CI/CD Pipeline](https://github.com/LEA-GO/HustleHub/actions/workflows/ci.yml/badge.svg)](https://github.com/LEA-GO/HustleHub/actions/workflows/ci.yml)
 
 HustleHub+ is a full-stack MERN marketplace. Freelancers sell services as gigs and clients book them. A booking becomes a (simulated) payment only once the freelancer accepts it. Security drove the design: on every request the API checks **who is allowed to do this**, and it never trusts the browser.
 

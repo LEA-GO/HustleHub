@@ -1462,8 +1462,8 @@ On top of the dataset there is a dashboard, **HustleHub Security Monitoring**, a
 ### 1. Get the Code
 
 ```bash
-git clone https://github.com/LEA-GO/hustlehub-freelance-marketplace.git
-cd hustlehub-freelance-marketplace
+git clone https://github.com/LEA-GO/HustleHub.git
+cd HustleHub
 ```
 
 ### 2. Configure the Backend
